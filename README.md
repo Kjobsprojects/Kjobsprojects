@@ -9,6 +9,12 @@ https://drive.google.com/file/d/1cTZZACGW6u6HFpItvtb5_qnJwyCzF6oG/view?usp=shari
 Here's my session of training a bot to respond to sound
 https://drive.google.com/file/d/1i3XRyvXK4UOrzpNlNBTOdtyCZCpj9xfN/view?usp=sharing
 
+I'm currently learning the Python programming language through Copilot
+<img width="2560" height="1504" alt="Copilot 10_25_2026 12_14_41 AM" src="https://github.com/user-attachments/assets/c5e85ed0-6274-4074-82d9-4d6022fc1fdc" />
+
+
+Currently learning prompt engineering
+
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
