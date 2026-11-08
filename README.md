@@ -15,6 +15,10 @@ I'm currently learning the Python programming language through Copilot
 
 Currently learning prompt engineering
 
+
+
+Currently mounted Linux Ubuntu and Mint on two seprate VMs; I  have used VMware and VituralBox to do these two task
+
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
