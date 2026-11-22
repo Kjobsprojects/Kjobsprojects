@@ -17,7 +17,11 @@ Currently learning prompt engineering
 
 
 
-Currently mounted Linux Ubuntu and Mint on two seprate VMs; I  have used VMware and VituralBox to do these two task
+I have learned how to mount the operating systems Linux Ubuntu and Mint on two separate VMs; I  have used VMware and VirtualBox. 
+
+
+Currently learning how scripting and automation on Ubuntu. 
+
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
