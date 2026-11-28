@@ -19,6 +19,8 @@ Currently learning prompt engineering
 
 I have learned how to mount the operating systems Linux Ubuntu and Mint on two separate VMs; I  have used VMware and VirtualBox. 
 
+Currently messing around and learning Wildcards for Linux
+<img width="1920" height="1032" alt="CLF-005_ Search for Files by Using Wildcards  Guided  and 26 more pages - Personal - Microsoft​ Edge 11_28_2026 4_42_11 PM" src="https://github.com/user-attachments/assets/5d20bd06-af45-4546-b682-9ec6e7fdfd03" />
 
 Currently learning how scripting and automation on Ubuntu. 
 
