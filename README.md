@@ -24,6 +24,8 @@ Currently messing around and learning Wildcards for Linux
 
 Currently learning how scripting and automation on Ubuntu. 
 
+Learning to manage inventory through Python
+
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
